@@ -1,3 +1,9 @@
+<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="160" alt="Norulab" /></a>
+
+[Explore Norulab’s Garmin watch faces](https://norulab.com/garmin-watch-faces/).
+
+---
+
 # Rivage · Crique Azur for VeryFit IDW13 (profile 497)
 
 A free Norulab watch face. Open the compiled ZIP in VeryEmulate, or download the editable Cloud Dial Studio project. Both contain the licence notices. The 240 × 284 face displays local time and the date. The release was tested on a computer. Physical watch testing is pending.
