@@ -1,4 +1,4 @@
-<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="160" alt="Norulab" /></a>
+<a href="https://norulab.com/en/watch-faces/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="160" alt="Norulab" /></a>
 
 # Rivage · Crique Azur for VeryFit IDW13 (profile 497)
 
@@ -7,6 +7,8 @@ A free Norulab watch face. Open the compiled ZIP in VeryEmulate, or download the
 [Download the Norulab release](https://github.com/Norulab/VeryFit-Custom-Watchfaces/releases/tag/rivage-idw13-v0.1.0) · [Installation guide](https://norulab.com/en/watch-faces/#rivage-veryfit-idw13) · [Community gallery submission](https://github.com/VortexWatch/VeryFit-Custom-Watchfaces/pull/1)
 
 The [paid Garmin edition of Rivage](https://norulab.com/garmin-watch-faces/rivage/) pairs two coastal designs with three colour palettes. [All Garmin watch faces](https://norulab.com/garmin-watch-faces/).
+
+[Request a custom watch face from Norulab](https://norulab.com/en/watch-faces/#watch-face-licensing).
 
 ---
 
